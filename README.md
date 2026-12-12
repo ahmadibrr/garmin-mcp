@@ -1,4 +1,4 @@
-# Garmin to Claude connector
+# Connector
 
 A small personal server that lets Claude read your Garmin Connect data (activities, sleep, HRV, training readiness, training status, race predictions) from any device, phone included.
 
